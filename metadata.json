@@ -1,0 +1,6 @@
+{
+  "name": "3D FPS Training Game",
+  "description": "A 3D First-Person Shooter training game featuring Pointer Lock Controls, WASD movement, procedural audio gunshots, customizable crosshairs, and interactive practice bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
